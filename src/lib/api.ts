@@ -1,4 +1,5 @@
-import axios, { AxiosError, InternalAxiosRequestConfig } from "axios";
+import axios from "axios",
+import type { AxiosError, InternalAxiosRequestConfig } from "axios";
 import type { TokenResponse } from "../types";
 
 const baseURL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api/v1").replace(/\/$/, "");
