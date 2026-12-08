@@ -1,4 +1,4 @@
-import axios from "axios",
+import axios from "axios";
 import type { AxiosError, InternalAxiosRequestConfig } from "axios";
 import type { TokenResponse } from "../types";
 
